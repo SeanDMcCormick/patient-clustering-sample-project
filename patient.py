@@ -47,7 +47,7 @@ Access to Care Values:
 
 The possible categorical values were generated using Claude AI, and validated by me for sensibility. 
 Presumably, these values would be pre-determined categories by researchers with a much stronger medical
-background than myself.
+background than myself. In any case, they represent a variety of data types, so adjustments would be trivial.
 
 
 General Methodology:
